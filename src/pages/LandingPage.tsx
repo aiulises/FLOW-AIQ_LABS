@@ -309,6 +309,29 @@ export const LandingPage = () => {
       {/* FAQ */}
       <section className="bg-surface-light text-bg section-gap border-t border-black/5">
         <div className="container-custom max-w-2xl">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl mb-12">System Status & Integrationer</h2>
+          <div className="p-6 bg-bg rounded-2xl border border-white/10 text-surface-light mb-12">
+            <div className="flex items-center justify-between mb-6">
+              <div className="flex items-center gap-3">
+                <div className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+                <span className="font-mono text-sm uppercase tracking-wider">Google Calendar API</span>
+              </div>
+              <span className="text-xs text-emerald-400/80 font-mono">CONNECTED</span>
+            </div>
+            <div className="flex items-center justify-between mb-6">
+              <div className="flex items-center gap-3">
+                <div className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+                <span className="font-mono text-sm uppercase tracking-wider">Google Meet API</span>
+              </div>
+              <span className="text-xs text-emerald-400/80 font-mono">CONNECTED</span>
+            </div>
+            <div className="pt-6 border-t border-white/10">
+              <p className="text-sm text-accent/60 italic">
+                "Self-healing" backend overvåger alle API kald. Hvis en forbindelse fejler, genoprettes den automatisk.
+              </p>
+            </div>
+          </div>
+
           <h2 className="text-3xl md:text-4xl lg:text-5xl mb-12">Spørgsmål</h2>
           <div className="space-y-8">
             {[

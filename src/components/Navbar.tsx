@@ -4,6 +4,7 @@ import { Menu, X, ChevronRight } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { BRAND, NAV_LINKS } from '../constants';
 import { cn } from '../lib/utils';
+import { SystemStatus } from './SystemStatus';
 
 export const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -34,18 +35,23 @@ export const Navbar = () => {
     )}>
       {/* Top Glowing Bar */}
       <div className="w-full border-b border-white/10 bg-bg-2/80 py-2 overflow-x-auto hide-scrollbar">
-        <div className="container-custom flex items-center justify-start sm:justify-end gap-3 sm:gap-6 min-w-max sm:min-w-0">
-          {topLinks.map(link => (
-            <a
-              key={link.name}
-              href={link.url}
-              target="_blank"
-              rel="noreferrer"
-              className="text-[10px] sm:text-xs font-mono text-accent-strong px-3 py-1.5 rounded-full border border-white/20 glow-badge bg-white/5 whitespace-nowrap"
-            >
-              {link.name}
-            </a>
-          ))}
+        <div className="container-custom flex items-center justify-between gap-6">
+          <div className="flex items-center gap-3">
+            <SystemStatus />
+          </div>
+          <div className="flex items-center gap-3 sm:gap-6 min-w-max sm:min-w-0">
+            {topLinks.map(link => (
+              <a
+                key={link.name}
+                href={link.url}
+                target="_blank"
+                rel="noreferrer"
+                className="text-[10px] sm:text-xs font-mono text-accent-strong px-3 py-1.5 rounded-full border border-white/20 glow-badge bg-white/5 whitespace-nowrap"
+              >
+                {link.name}
+              </a>
+            ))}
+          </div>
         </div>
       </div>
 
